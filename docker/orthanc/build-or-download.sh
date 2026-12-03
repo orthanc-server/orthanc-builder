@@ -968,8 +968,10 @@ elif [[ $target == "orthanc-stone-wasm" ]]; then
         wget https://public-files.orthanc.team/third-party-downloads/fontawesome-free-5.14.0-web.zip
         wget https://public-files.orthanc.team/third-party-downloads/ubuntu-font-family-0.83.zip
         wget https://public-files.orthanc.team/third-party-downloads/pixman-0.34.0.tar.gz
+        wget https://public-files.orthanc.team/third-party-downloads/pixman-0.46.4.tar.gz
         wget https://public-files.orthanc.team/third-party-downloads/freetype-2.9.1.tar.gz
         wget https://public-files.orthanc.team/third-party-downloads/cairo-1.14.12.tar.xz
+        wget https://public-files.orthanc.team/third-party-downloads/cairo-1.18.6.tar.xz
         wget https://public-files.orthanc.team/third-party-downloads/dcmtk-3.7.0.tar.gz
         wget https://public-files.orthanc.team/third-party-downloads/boost_1_89_0_bcpdigest-1.12.11.tar.gz
         wget https://public-files.orthanc.team/third-party-downloads/e2fsprogs-1.44.5.tar.gz

@@ -107,6 +107,7 @@ RUN wget https://public-files.orthanc.team/third-party-downloads/3DHOP_4.3.zip &
     wget https://public-files.orthanc.team/third-party-downloads/Font-Awesome-4.7.0.tar.gz && \
     wget https://public-files.orthanc.team/third-party-downloads/gdcm-3.0.22.tar.gz && \
     wget https://public-files.orthanc.team/third-party-downloads/gdcm-3.0.24.tar.gz && \
+    wget https://public-files.orthanc.team/third-party-downloads/gdcm-3.2.7.tar.gz && \
     wget https://public-files.orthanc.team/third-party-downloads/jpegsrc.v9f.tar.gz && \
     wget https://public-files.orthanc.team/third-party-downloads/jquery-3.4.1.min.js && \
     wget https://public-files.orthanc.team/third-party-downloads/jquery-ui-1.11.3.zip && \
@@ -131,6 +132,7 @@ RUN wget https://public-files.orthanc.team/third-party-downloads/3DHOP_4.3.zip &
     wget https://public-files.orthanc.team/third-party-downloads/orthanc-framework/Orthanc-1.12.10.tar.gz && \
     wget https://public-files.orthanc.team/third-party-downloads/orthanc-framework/Orthanc-1.12.11.tar.gz && \    
     wget https://public-files.orthanc.team/third-party-downloads/orthanc-framework/Orthanc-1.13.0.tar.gz && \
+    wget https://public-files.orthanc.team/third-party-downloads/orthanc-framework/Orthanc-1.13.1.tar.gz && \
     wget https://public-files.orthanc.team/third-party-downloads/orthanc-framework/Orthanc-0ebe8cfd9bf7.tar.gz && \
     wget https://public-files.orthanc.team/third-party-downloads/orthanc-framework/Orthanc-56eb61c86f93.tar.gz && \
     wget https://public-files.orthanc.team/third-party-downloads/orthanc-framework/Orthanc-94c7f3784456.tar.gz && \
