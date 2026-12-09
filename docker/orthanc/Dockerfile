@@ -376,7 +376,8 @@ COPY --from=build-oe2 --chown=orthanc:orthanc --chmod=755 /build/libOrthancExplo
 COPY --from=build-plugin-volview --chown=orthanc:orthanc --chmod=755 /build/libOrthancVolView.so /usr/share/orthanc/plugins-available/
 COPY --from=build-plugin-ohif --chown=orthanc:orthanc --chmod=755 /build/libOrthancOHIF.so /usr/share/orthanc/plugins-available/
 COPY --from=build-plugin-stl --chown=orthanc:orthanc --chmod=755 /build/libOrthancSTL.so /usr/share/orthanc/plugins-available/
-COPY --from=build-plugin-stl /opt/dependencies/ /usr/lib/x86_64-linux-gnu
+COPY --from=build-plugin-stl /opt/dependencies/ /opt/orthanc-stl-dependencies/
+RUN echo /opt/orthanc-stl-dependencies > /etc/ld.so.conf.d/orthanc-stl-dependencies.conf && ldconfig
 COPY --from=build-plugin-advanced-storage --chown=orthanc:orthanc --chmod=755 /build/libAdvancedStorage.so /usr/share/orthanc/plugins-available/
 COPY --from=build-plugin-worklists --chown=orthanc:orthanc --chmod=755 /build/libOrthancWorklists.so /usr/share/orthanc/plugins-available/
 COPY --from=build-plugin-pixels-masker --chown=orthanc:orthanc --chmod=755 /build/libOrthancPixelsMasker.so /usr/share/orthanc/plugins-available/
