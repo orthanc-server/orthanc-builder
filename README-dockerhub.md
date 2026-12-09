@@ -24,7 +24,7 @@ Release notes are available [here](https://github.com/orthanc-server/orthanc-bui
 
 # packages content
 
-#### 26.11.0 Default image
+#### 26.12.0 Default image
 ```
 component                             version
 ---------------------------------------------
@@ -39,7 +39,7 @@ Stone Web viewer plugin               3.0+d4a8203b3390
 Orthanc Web viewer plugin             2.10
 wSI Web viewer plugin                 4.0
 Transfers accelerator plugin          1.7
-GDCM plugin                           1.8
+GDCM plugin                           1.9
 ODBC plugin                           1.3
 MySQL plugins                         5.2
 TCIA plugin                           1.3
@@ -68,7 +68,7 @@ Lua                                   5.4
 
 ```
 
-#### 26.11.0-full image
+#### 26.12.0-full image
 ```
 additional component                  version
 ---------------------------------------------
