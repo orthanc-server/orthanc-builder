@@ -59,8 +59,8 @@ if [[ $LOGS_THREADNAMES_IN_CONTEXT == true ]]; then
 fi
 
 extraargs=""
-if [[ ! -z $ORTHANC_ARGS ]]; then
-	extraargs=$ORTHANC_ARGS
+if [[ ! -z $ORTHANC_STARTUP_EXTRA_ARGS ]]; then
+	extraargs=$ORTHANC_STARTUP_EXTRA_ARGS
 fi
 
 if [[ ! -z $BEFORE_ORTHANC_STARTUP_SCRIPT ]]; then
