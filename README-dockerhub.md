@@ -30,7 +30,7 @@ component                             version
 ---------------------------------------------
 Orthanc server                        1.13.1
 Housekeeper plugin                    1.13.1
-Orthanc Explorer 2                    1.15.1
+Orthanc Explorer 2                    1.15.2
 PostgreSQL plugins                    11.0
 DICOMweb plugin                       1.24
 Python plugin                         7.1
