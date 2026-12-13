@@ -942,6 +942,10 @@ elif [[ $target == "orthanc-wsi" ]]; then
         cmake $framework_flags -DALLOW_DOWNLOADS=ON -DCMAKE_BUILD_TYPE:STRING=Release -DUSE_SYSTEM_GOOGLE_TEST=ON -DUSE_SYSTEM_ORTHANC_SDK=OFF -DUSE_SYSTEM_OPENJPEG=OFF -DUSE_SYSTEM_DCMTK=OFF $sourcesRootPath/Applications
         make -j 4
 
+        # the exe must bin in $buildRootPath for 'upload' to work
+        mv /build-apps/OrthancWSIDicomToTiff $buildRootPath/OrthancWSIDicomToTiff
+        mv /build-apps/OrthancWSIDicomizer $buildRootPath/OrthancWSIDicomizer
+
         upload OrthancWSIDicomToTiff
         upload OrthancWSIDicomizer
     fi
