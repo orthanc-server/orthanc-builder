@@ -107,15 +107,6 @@ FROM orthanc-builder-base AS build-plugin-wsi
 ARG ORTHANC_WSI_COMMIT_ID
 RUN /scripts/build-or-download.sh version=$STABLE_OR_UNSTABLE target=orthanc-wsi commitId=$ORTHANC_WSI_COMMIT_ID baseImage=$PLATFORM/$BASE_IMAGE_TAG preferDownloads=$PREFER_DOWNLOADS enableUploads=$ENABLE_UPLOAD
 
-RUN mkdir /downloads
-
-# TODO: we should probably build these tools here as well
-# RUN wget https://orthanc.uclouvain.be/downloads/linux-standard-base/orthanc-wsi/4.0/OrthancWSIDicomToTiff --output-document /downloads/OrthancWSIDicomToTiff --quiet
-# RUN wget https://orthanc.uclouvain.be/downloads/linux-standard-base/orthanc-wsi/4.0/OrthancWSIDicomizer --output-document /downloads/OrthancWSIDicomizer --quiet
-RUN wget https://public-files.orthanc.team/lsb-mirror/OrthancWSIDicomToTiff-4.0 --output-document /downloads/OrthancWSIDicomToTiff --quiet
-RUN wget https://public-files.orthanc.team/lsb-mirror/OrthancWSIDicomizer-4.0 --output-document /downloads/OrthancWSIDicomizer --quiet
-
-
 ########################## Orthanc Webviewer
 
 FROM orthanc-builder-base AS build-plugin-owv
@@ -360,8 +351,8 @@ COPY --from=build-plugin-mysql --chown=orthanc:orthanc --chmod=755 /build/libOrt
 COPY --from=build-plugin-transfers --chown=orthanc:orthanc --chmod=755 /build/libOrthancTransfers.so /usr/share/orthanc/plugins-available/
 COPY --from=build-plugin-dicomweb --chown=orthanc:orthanc --chmod=755 /build/libOrthancDicomWeb.so /usr/share/orthanc/plugins-available/
 COPY --from=build-plugin-wsi --chown=orthanc:orthanc --chmod=755 /build/libOrthancWSI.so /usr/share/orthanc/plugins-available/
-COPY --from=build-plugin-wsi --chown=orthanc:orthanc --chmod=755 /downloads/OrthancWSIDicomToTiff /usr/local/bin/
-COPY --from=build-plugin-wsi --chown=orthanc:orthanc --chmod=755 /downloads/OrthancWSIDicomizer /usr/local/bin/
+COPY --from=build-plugin-wsi --chown=orthanc:orthanc --chmod=755 /build-apps/OrthancWSIDicomToTiff /usr/local/bin/
+COPY --from=build-plugin-wsi --chown=orthanc:orthanc --chmod=755 /build-apps/OrthancWSIDicomizer /usr/local/bin/
 COPY --from=build-plugin-auth --chown=orthanc:orthanc --chmod=755 /build/libOrthancAuthorization.so /usr/share/orthanc/plugins-available/
 COPY --from=build-plugin-owv --chown=orthanc:orthanc --chmod=755 /build/libOrthancWebViewer.so /usr/share/orthanc/plugins-available/
 COPY --from=build-plugin-python --chown=orthanc:orthanc --chmod=755 /build/libOrthancPython.so /usr/share/orthanc/plugins-available/

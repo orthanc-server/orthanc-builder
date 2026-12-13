@@ -913,6 +913,8 @@ elif [[ $target == "orthanc-dicomweb" ]]; then
 elif [[ $target == "orthanc-wsi" ]]; then
 
     dl=$(( $dl + $(download libOrthancWSI.so) ))
+    dl=$(( $dl + $(download OrthancWSIDicomToTiff) ))
+    dl=$(( $dl + $(download OrthancWSIDicomizer) ))
 
     if [[ $dl != 0 ]]; then
 
@@ -927,10 +929,21 @@ elif [[ $target == "orthanc-wsi" ]]; then
         cmake $framework_flags -DALLOW_DOWNLOADS=ON -DCMAKE_BUILD_TYPE:STRING=Release -DUSE_SYSTEM_GOOGLE_TEST=ON -DUSE_SYSTEM_ORTHANC_SDK=OFF -DUSE_SYSTEM_OPENJPEG=OFF $sourcesRootPath/ViewerPlugin
         make -j 4
 
-        # TODO: build dicomizer tools ?
-
         upload libOrthancWSI.so
+        popd
 
+        # build the dicomizer apps
+        # TODO: right now, we do not patch the version name of Applications since their format is slightly different
+        link_third_party_downloads $sourcesRootPath/Applications/ThirdPartyDownloads
+
+        mkdir /build-apps
+        pushd /build-apps
+        
+        cmake $framework_flags -DALLOW_DOWNLOADS=ON -DCMAKE_BUILD_TYPE:STRING=Release -DUSE_SYSTEM_GOOGLE_TEST=ON -DUSE_SYSTEM_ORTHANC_SDK=OFF -DUSE_SYSTEM_OPENJPEG=OFF -DUSE_SYSTEMDCMTK=OFF $sourcesRootPath/Applications
+        make -j 4
+
+        upload OrthancWSIDicomToTiff
+        upload OrthancWSIDicomizer
     fi
 
 elif [[ $target == "download-orthanc-stone-wasm" ]]; then

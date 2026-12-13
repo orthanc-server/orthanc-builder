@@ -29,8 +29,10 @@ Pending changes
 - upgraded GDCM plugin to [1.9](https://orthanc.uclouvain.be/hg/orthanc-gdcm/file/default/NEWS)
 - DOCKER:
   - Fix #39: [STL plugin not loading on ARM64](https://github.com/orthanc-server/orthanc-builder/issues/39)
+  - Fix #41: [OrthancWSIDicomizer and OrthancWSIDicomToTiff have the wrong architecture on ARM64](https://github.com/orthanc-server/orthanc-builder/issues/41)
   - New environment variable `ORTHANC_STARTUP_EXTRA_ARGS` to define arguments that are appended
     to the orthanc command line at startup.
+
 
 26.11.1
 -------
