@@ -939,7 +939,7 @@ elif [[ $target == "orthanc-wsi" ]]; then
         mkdir /build-apps
         pushd /build-apps
         
-        cmake $framework_flags -DALLOW_DOWNLOADS=ON -DCMAKE_BUILD_TYPE:STRING=Release -DUSE_SYSTEM_GOOGLE_TEST=ON -DUSE_SYSTEM_ORTHANC_SDK=OFF -DUSE_SYSTEM_OPENJPEG=OFF -DUSE_SYSTEMDCMTK=OFF $sourcesRootPath/Applications
+        cmake $framework_flags -DALLOW_DOWNLOADS=ON -DCMAKE_BUILD_TYPE:STRING=Release -DUSE_SYSTEM_GOOGLE_TEST=ON -DUSE_SYSTEM_ORTHANC_SDK=OFF -DUSE_SYSTEM_OPENJPEG=OFF -DUSE_SYSTEM_DCMTK=OFF $sourcesRootPath/Applications
         make -j 4
 
         upload OrthancWSIDicomToTiff
