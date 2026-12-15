@@ -34,7 +34,7 @@ Orthanc Explorer 2                    1.15.2
 PostgreSQL plugins                    11.0
 DICOMweb plugin                       1.24
 Python plugin                         7.1
-Authorization plugin                  0.12.1
+Authorization plugin                  0.12.2
 Stone Web viewer plugin               3.0+d4a8203b3390
 Orthanc Web viewer plugin             2.10
 wSI Web viewer plugin                 4.0

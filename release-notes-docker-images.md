@@ -27,6 +27,7 @@ Pending changes
 
 - upgraded Orthanc Explorer 2 plugin to [1.15.2](https://github.com/orthanc-server/orthanc-explorer-2/blob/master/release-notes.md)
 - upgraded GDCM plugin to [1.9](https://orthanc.uclouvain.be/hg/orthanc-gdcm/file/default/NEWS)
+- upgraded advanced authorization plugin to [0.12.2](https://orthanc.uclouvain.be/hg/orthanc-authorization/file/default/NEWS)
 - DOCKER:
   - Fix #39: [STL plugin not loading on ARM64](https://github.com/orthanc-server/orthanc-builder/issues/39)
   - Fix #41: [OrthancWSIDicomizer and OrthancWSIDicomToTiff have the wrong architecture on ARM64](https://github.com/orthanc-server/orthanc-builder/issues/41)
